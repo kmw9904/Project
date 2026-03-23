@@ -1,0 +1,19 @@
+[project]
+name = "my-openclaw-like-assistant"
+version = "0.2.0"
+description = "Telegram-driven self-hosted coding assistant with PR-first workflow"
+requires-python = ">=3.12"
+dependencies = [
+  "requests>=2.32.0",
+  "PyYAML>=6.0.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
